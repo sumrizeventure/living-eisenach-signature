@@ -15,11 +15,18 @@
   rename or make that repository private, or the images disappear from every
   email already sent. To change an image, replace the file there under the same name.
 
-  Note: every row of the card is its own full-width link with the padding inside it,
-  so the whole card, edges included, opens the review page. Gmail's editor would
-  break a single link wrapped around a table. The 100% width is set with the
-  width="100%" attribute on purpose: Chrome turns CSS percentages into fixed
-  pixels when copying, which would break the mobile layout.
+  LINKS: set for LIVING Eisenach. If you reuse this file for another business, replace BOTH
+  before use:
+  - Review link (5x): https://search.google.com/local/writereview?placeid=ChIJb0z80H-cpEcRa3lOi7RcxIU
+  - Feedback e-mail (1x): info@living-eisenach.de
+
+  STRUCTURE: two separate click areas, never nested. Review area: every row above the
+  grey line is its own full-width link to the review page, so the whole area is
+  clickable (Gmail's editor would break a single link wrapped around several rows).
+  Feedback line: its own row below, outside the review links, kept grey and low-key;
+  only the word "hier" is a mailto link. Width: width="340" attribute (classic Outlook
+  respects it) plus max-width:100% so it shrinks on small phones. No CSS percentages:
+  Chrome's copy turns them into fixed pixels.
 -->
 <!DOCTYPE html>
 <html lang="de">
@@ -29,7 +36,7 @@
 <title>LIVING Eisenach Bewertung</title>
 </head>
 <body style="margin:0;padding:24px 16px;">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#FFFFFF" style="max-width:340px;border-collapse:separate;border-spacing:0;background-color:#FFFFFF;border:1px solid #DADCE0;border-radius:12px;color:#111111;font-family:Arial,Helvetica,sans-serif;">
+<table role="presentation" width="340" cellpadding="0" cellspacing="0" border="0" bgcolor="#FFFFFF" style="max-width:100%;border-collapse:separate;border-spacing:0;background-color:#FFFFFF;border:1px solid #DADCE0;border-radius:12px;color:#111111;font-family:Arial,Helvetica,sans-serif;">
 <tr>
 <td align="center" style="padding:0;text-align:center;">
 <a href="https://search.google.com/local/writereview?placeid=ChIJb0z80H-cpEcRa3lOi7RcxIU" target="_blank" title="Jetzt auf Google bewerten" style="display:block;padding:12px 20px 0 20px;text-align:center;text-decoration:none;color:#111111;"><img src="https://sumrizeventure.github.io/living-eisenach-signature/living-logo.png" width="188" height="135" alt="LIVING Eisenach" style="display:inline-block;width:188px;height:135px;border:0;outline:none;text-decoration:none;vertical-align:top;color:#327430;font-family:Arial,Helvetica,sans-serif;font-size:18px;font-weight:bold;"></a>
@@ -52,8 +59,11 @@
 </tr>
 <tr>
 <td align="center" style="padding:0;text-align:center;">
-<a href="https://search.google.com/local/writereview?placeid=ChIJb0z80H-cpEcRa3lOi7RcxIU" target="_blank" title="Jetzt auf Google bewerten" style="display:block;padding:16px 20px 20px 20px;text-align:center;text-decoration:none;color:#FFFFFF;"><span style="display:inline-block;padding:10px 22px;border-radius:20px;background-color:#327430;color:#FFFFFF;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;line-height:18px;text-decoration:none;">Jetzt auf Google bewerten</span></a>
+<a href="https://search.google.com/local/writereview?placeid=ChIJb0z80H-cpEcRa3lOi7RcxIU" target="_blank" title="Jetzt auf Google bewerten" style="display:block;padding:16px 20px 14px 20px;text-align:center;text-decoration:none;color:#FFFFFF;"><span style="display:inline-block;padding:10px 22px;border-radius:20px;background-color:#327430;color:#FFFFFF;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;line-height:18px;text-decoration:none;">Jetzt auf Google bewerten</span></a>
 </td>
+</tr>
+<tr>
+<td align="center" style="padding:0 20px 14px 20px;text-align:center;color:#80868B;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:17px;"><span style="color:#80868B;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:17px;">Etwas hat nicht gepasst? <span style="white-space:nowrap;">Schreib uns <a href="mailto:info@living-eisenach.de?subject=Feedback%20zu%20meinem%20Training" title="E-Mail an LIVING schreiben" style="color:#80868B;text-decoration:underline;">hier</a>.</span></span></td>
 </tr>
 </table>
 </body>
