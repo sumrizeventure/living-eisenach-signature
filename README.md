@@ -2,7 +2,7 @@
 
 Hosts the images for the Google review card used in the email signature of
 LIVING Eisenach (Gesundheit und Fitness). The card links to the studio's Google
-review page. Below it, a quiet grey line ("Etwas hat nicht gepasst? Schreib mir hier.")
+review page. Below it, a quiet grey line ("Etwas hat nicht gepasst? Schreib uns hier.")
 opens an email to info@living-eisenach.de; only the word "hier" is a link.
 
 | File | Purpose |
