@@ -19,3 +19,16 @@ The images are served with GitHub Pages:
 **Keep this repository public and keep the file names.** Emails that have already
 been sent load the images from these addresses. To swap an image, upload a
 replacement with the same name and size.
+
+## GoHighLevel (automatic emails)
+
+GHL's workflow email editor rewrites normal card code (links turn blue and underlined, the
+button disappears). `ghl-code.txt` is the card as images with links, which GHL keeps:
+open the workflow's Send Email action, switch the editor to source code, and paste the
+content of `ghl-code.txt` where the card should appear.
+
+| File | Purpose |
+| --- | --- |
+| `ghl-code.txt` | Paste-ready code for GHL: card image (links to the review page) + feedback line image (opens the email). |
+| `living-card-image.png` | The card as one image (340 px wide, stored at 3×). |
+| `living-feedback-image.png` | The grey feedback line as an image. |
