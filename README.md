@@ -40,3 +40,10 @@ black "card face" image (`living-card-face.png`, graphite with a soft shadow, no
 does not look like a payment card), the card has 18px corners and no divider. Install it like
 the normal card. `ghl-code-premium.txt` is its image version for GoHighLevel
 (`living-premium-card-image.png`, `living-premium-feedback-image.png`).
+
+## Premium: Twin design (Dec 2026)
+
+`living-premium-review-widget.html`: Twin design (face `living-card-face-v2.png`, button image `living-cta-v1.png`).
+The CTA button is an image, a twin of the card face (same width and corners), so dark mode in
+the Gmail app cannot make it unreadable. Earlier premium images stay online for emails already
+sent. `ghl-code-premium.txt` still shows the earlier premium design.
