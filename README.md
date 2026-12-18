@@ -50,4 +50,4 @@ sent. `ghl-code-premium.txt` still shows the earlier premium design.
 
 ### White version
 
-`living-premium-white-review-widget.html`: white Twin card (face `living-card-face-white-v1.png`, logo in its own colors; button `living-cta-white-v1.png`).
+`living-premium-white-review-widget.html`: white Twin card (face `living-card-face-white-v1.png`, logo in its own colors; button `living-cta-green-v1.png`, green; the earlier white button `living-cta-white-v1.png` stays online).
